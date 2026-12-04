@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastrar Doação | Elo Solidário</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">ES</span>
+        <span>Elo Solidário</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="mural.html">Mural de Doações</a></li>
+          <li><a href="doar.html" class="active">Cadastrar Doação</a></li>
+          <li><a href="contato.html">Contato & Segurança</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container form-layout">
+      <div class="form-card">
+        <span class="pill">Sem necessidade de login</span>
+        <h1>Cadastrar Doação</h1>
+        <p class="subtitle">Preencha os dados do item para disponibilizá-lo no mural de Guarulhos - SP.</p>
+
+        <form id="form-doacao" novalidate>
+          <div class="form-group">
+            <label for="titulo">Título da doação *</label>
+            <input type="text" id="titulo" name="titulo" required maxlength="80"
+              placeholder="Ex.: Kit de roupas infantis (4 a 6 anos)" />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="categoria">Categoria *</label>
+              <select id="categoria" name="categoria" required>
+                <option value="">Selecione...</option>
+                <option value="Roupas">Roupas</option>
+                <option value="Alimentos">Alimentos</option>
+                <option value="Higiene Pessoal">Higiene Pessoal</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="localizacao">Bairro / Localização em Guarulhos *</label>
+              <input type="text" id="localizacao" name="localizacao" required
+                placeholder="Ex.: Vila Galvão - Guarulhos, SP" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="descricao">Descrição detalhada do item *</label>
+            <textarea id="descricao" name="descricao" rows="4" required
+              placeholder="Informe quantidade, tamanho, estado de conservação e condições para retirada."></textarea>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="responsavel">Nome do responsável ou iniciativa *</label>
+              <input type="text" id="responsavel" name="responsavel" required
+                placeholder="Ex.: Maria Oliveira ou Projeto Bairro Unido" />
+            </div>
+
+            <div class="form-group">
+              <label for="whatsapp">WhatsApp para contato (DDD + número) *</label>
+              <input type="tel" id="whatsapp" name="whatsapp" required
+                placeholder="Ex.: 11999998888" />
+            </div>
+          </div>
+
+          <div class="form-group checkbox-group">
+            <input type="checkbox" id="termo-seguranca" required />
+            <label for="termo-seguranca">
+              Declaro que os itens estão em boas condições de uso e, no caso de alimentos,
+              estão dentro do prazo de validade e com embalagem lacrada/adequada.
+            </label>
+          </div>
+
+          <div id="form-mensagem" class="alert" hidden></div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Publicar no Mural</button>
+            <a href="mural.html" class="btn btn-secondary">Cancelar</a>
+          </div>
+        </form>
+      </div>
+
+      <aside class="info-sidebar">
+        <div class="card">
+          <h3>Orientação de Segurança</h3>
+          <ul class="bullet-list">
+            <li>Alimentos anunciados devem estar próprios para consumo, dentro do prazo de validade e com embalagem íntegra.</li>
+            <li>Combine a retirada ou entrega em locais públicos e movimentados de Guarulhos.</li>
+            <li>Assim que entregar o item, altere o status no mural para <strong>Doado</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Nota Técnica (Sprint 3)</h3>
+          <p>
+            Esta versão utiliza <code>LocalStorage</code> no navegador para persistência imediata e demonstração funcional.
+            O esquema segue exatamente as tabelas <code>CATEGORIA</code>, <code>DOADOR_CONTATO</code> e <code>DOACAO</code>
+            definidas no modelo relacional da Sprint 2.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <strong>Elo Solidário</strong> — Projeto de Extensão Web Standard (ENIAC)
+        <p>Abrangência inicial: Guarulhos - SP • Sem fins lucrativos</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Início</a>
+        <a href="mural.html">Mural</a>
+        <a href="doar.html">Cadastrar</a>
+        <a href="contato.html">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
