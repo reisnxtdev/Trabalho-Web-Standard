@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mural de Doações | Elo Solidário</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">ES</span>
+        <span>Elo Solidário</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="mural.html" class="active">Mural de Doações</a></li>
+          <li><a href="doar.html">Cadastrar Doação</a></li>
+          <li><a href="contato.html">Contato & Segurança</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="page-head">
+        <div>
+          <span class="pill">Guarulhos - SP</span>
+          <h1>Mural de Doações</h1>
+          <p>Consulte itens disponíveis, filtre por categoria e entre em contato diretamente com o doador.</p>
+        </div>
+        <a href="doar.html" class="btn btn-primary">+ Nova Doação</a>
+      </div>
+
+      <section class="filter-bar" aria-label="Filtros de doações">
+        <div class="filter-group">
+          <label for="filtro-categoria">Categoria</label>
+          <select id="filtro-categoria">
+            <option value="todas">Todas as categorias</option>
+            <option value="Roupas">Roupas</option>
+            <option value="Alimentos">Alimentos</option>
+            <option value="Higiene Pessoal">Higiene Pessoal</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filtro-status">Status</label>
+          <select id="filtro-status">
+            <option value="todos">Todos os status</option>
+            <option value="Disponível">Disponível</option>
+            <option value="Doado">Doado</option>
+          </select>
+        </div>
+
+        <div class="filter-group filter-search">
+          <label for="filtro-busca">Buscar por item ou bairro</label>
+          <input type="text" id="filtro-busca" placeholder="Ex.: agasalho, cesta básica, Centro, Pimentas..." />
+        </div>
+      </section>
+
+      <div id="mural-feedback" class="mural-info"></div>
+      <div class="donations-grid" id="mural-lista"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <strong>Elo Solidário</strong> — Projeto de Extensão Web Standard (ENIAC)
+        <p>Abrangência inicial: Guarulhos - SP • Sem fins lucrativos</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Início</a>
+        <a href="mural.html">Mural</a>
+        <a href="doar.html">Cadastrar</a>
+        <a href="contato.html">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
